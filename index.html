@@ -48,7 +48,7 @@
       <h1>All <span>Recipes</span></h1>
       <p>Filter, search, and save what excites your palate.</p>
       <div id="search-container">
-        <input type="text" placeholder="Search recipes...">
+        <input type="text" placeholder="Search recipes..." id="search-field">
         <select id="cuisines">
           <option value="NA">All Cuisines</option>
         </select>
@@ -103,8 +103,6 @@
       <p id="fav-description-info">Saved recipes live here — synced to your device.</p>
     </div>
     <div class="fav-item-section">
-      <p id="empty-icon">♥</p>
-      <p id="empty-fav-caption">No favorites yet. Tap the heart on any recipe to save it.</p>
     </div>
   </section>
   <!-- ! Footer Page -->
@@ -144,6 +142,39 @@
       <p>&copy; 2026 RedPlate. Crafted with passion.</p>
     </div>
   </footer>
+  <!-- !Individual Recipe -->
+   <section id="solo-recipe">
+    <div class="solo-recipe-image-section">
+      <img src="https://cdn.dummyjson.com/recipe-images/10.webp" alt="item">
+      <p id="close-btn">x</p>
+      <div class="solo-recipe-title">
+        <p>ITALIAN - MEDIUM</p>
+        <h1>Shrimp Scampi Pasta</h1>
+      </div>
+    </div>
+    <div class="solo-recipe-numbers">
+      <aside>
+        <h1>15m</h1>
+        <p>PREP</p>
+      </aside>
+      <aside>
+        <h1>20m</h1>
+        <p>COOK</p>
+      </aside>
+      <aside>
+        <h1>3</h1>
+        <p>SERVINGS</p>
+      </aside>
+      <aside>
+        <h1>400</h1>
+        <p>CALORIES</p>
+      </aside>
+      <aside>
+        <h1><i class="fa-solid fa-star"></i> 4.3</h1>
+        <p>5 REVIEWS</p>
+      </aside>
+    </div>
+   </section>
   <script src="./script.js"></script>
 </body>
 
